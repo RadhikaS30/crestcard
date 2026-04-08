@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CrestCard - Credit Card Management System
 
 A modern, dark-themed credit card management and application platform built with React, TypeScript, and Tailwind CSS.
@@ -79,3 +80,7 @@ src/
 ├── main.tsx            # Entry point
 └── index.css           # Global styles & design tokens
 ```
+=======
+# crestcard
+Responsive credit card management and application platform built with React, TypeScript, Vite, and Tailwind CSS
+>>>>>>> 09281e1a9b798d02157da2ead52bda5b23ed8cc3
